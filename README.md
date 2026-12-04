@@ -18,7 +18,7 @@ Revenew runs your app's monetization from remote configuration: interstitials, a
        repositories {
            google()
            mavenCentral()
-           maven { url = uri("https://apprevenew-com.github.io/revenew-sdk-android/") }
+           maven { url = uri("https://raw.githubusercontent.com/apprevenew-com/revenew-sdk-android/deploy/maven/") }
            maven {
                url = uri("https://artifact.bytedance.com/repository/pangle/")
                content { includeGroup("com.pangle.global") }
